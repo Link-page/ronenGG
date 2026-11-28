@@ -60,7 +60,7 @@
         "username": "natanelf"
       },
       {
-        "quantity": 6000,
+        "quantity": 6500,
         "user_id": 45187773,
         "username": "omerbig2012"
       },
@@ -109,13 +109,13 @@
     "kicks_gifts_week": [
       {
         "quantity": 2000,
-        "user_id": 113133477,
-        "username": "BlaBlaBla696"
-      },
-      {
-        "quantity": 1500,
         "user_id": 45187773,
         "username": "omerbig2012"
+      },
+      {
+        "quantity": 2000,
+        "user_id": 113133477,
+        "username": "BlaBlaBla696"
       },
       {
         "quantity": 1000,

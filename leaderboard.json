@@ -60,12 +60,12 @@
         "username": "natanelf"
       },
       {
-        "quantity": 6500,
+        "quantity": 7000,
         "user_id": 45187773,
         "username": "omerbig2012"
       },
       {
-        "quantity": 6000,
+        "quantity": 7000,
         "user_id": 113133477,
         "username": "BlaBlaBla696"
       },
@@ -108,19 +108,29 @@
     "kicks_gifts_month_enabled": true,
     "kicks_gifts_week": [
       {
-        "quantity": 2000,
+        "quantity": 3000,
+        "user_id": 113133477,
+        "username": "BlaBlaBla696"
+      },
+      {
+        "quantity": 2500,
         "user_id": 45187773,
         "username": "omerbig2012"
       },
       {
-        "quantity": 2000,
-        "user_id": 113133477,
-        "username": "BlaBlaBla696"
+        "quantity": 1000,
+        "user_id": 8305661,
+        "username": "Twisteree"
       },
       {
         "quantity": 1000,
         "user_id": 8268329,
         "username": "Trexthefrog"
+      },
+      {
+        "quantity": 1000,
+        "user_id": 114381785,
+        "username": "iMargii"
       },
       {
         "quantity": 1000,
@@ -134,28 +144,18 @@
       },
       {
         "quantity": 500,
-        "user_id": 63709644,
-        "username": "NinjaBoyOri"
+        "user_id": 79717253,
+        "username": "OmriMizrahi"
       },
       {
         "quantity": 500,
-        "user_id": 129948232,
-        "username": "Gujuuu"
+        "user_id": 79375858,
+        "username": "yarin2208"
       },
       {
         "quantity": 500,
-        "user_id": 125101135,
-        "username": "EitanKing213"
-      },
-      {
-        "quantity": 500,
-        "user_id": 108576892,
-        "username": "michaelteitel"
-      },
-      {
-        "quantity": 500,
-        "user_id": 102152515,
-        "username": "NoamWorld"
+        "user_id": 66906501,
+        "username": "FlYeRBlue"
       }
     ],
     "kicks_gifts_week_enabled": true

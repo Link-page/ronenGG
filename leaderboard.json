@@ -7,7 +7,7 @@
         "username": "natanelf"
       },
       {
-        "quantity": 222000,
+        "quantity": 223000,
         "user_id": 87190114,
         "username": "RB6666"
       },
@@ -53,7 +53,43 @@
       }
     ],
     "kicks_gifts_lifetime_enabled": true,
-    "kicks_gifts_month": [],
+    "kicks_gifts_month": [
+      {
+        "quantity": 2500,
+        "user_id": 135204469,
+        "username": "King2656"
+      },
+      {
+        "quantity": 2000,
+        "user_id": 56738129,
+        "username": "eillay22"
+      },
+      {
+        "quantity": 2000,
+        "user_id": 3138930,
+        "username": "gerbi"
+      },
+      {
+        "quantity": 1000,
+        "user_id": 87190114,
+        "username": "RB6666"
+      },
+      {
+        "quantity": 1000,
+        "user_id": 103112585,
+        "username": "Yei_NE"
+      },
+      {
+        "quantity": 500,
+        "user_id": 45187773,
+        "username": "omerbig2012"
+      },
+      {
+        "quantity": 9,
+        "user_id": 77769329,
+        "username": "Guy010"
+      }
+    ],
     "kicks_gifts_month_enabled": true,
     "kicks_gifts_week": [
       {
@@ -62,9 +98,34 @@
         "username": "AVI_Peretz2003"
       },
       {
+        "quantity": 2500,
+        "user_id": 135204469,
+        "username": "King2656"
+      },
+      {
+        "quantity": 2000,
+        "user_id": 56738129,
+        "username": "eillay22"
+      },
+      {
+        "quantity": 2000,
+        "user_id": 3138930,
+        "username": "gerbi"
+      },
+      {
+        "quantity": 1000,
+        "user_id": 87190114,
+        "username": "RB6666"
+      },
+      {
         "quantity": 1000,
         "user_id": 121527155,
         "username": "Mikeystots"
+      },
+      {
+        "quantity": 1000,
+        "user_id": 103112585,
+        "username": "Yei_NE"
       },
       {
         "quantity": 501,

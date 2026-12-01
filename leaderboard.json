@@ -53,64 +53,33 @@
       }
     ],
     "kicks_gifts_lifetime_enabled": true,
-    "kicks_gifts_month": [
-      {
-        "quantity": 70000,
-        "user_id": 67453019,
-        "username": "natanelf"
-      },
-      {
-        "quantity": 7000,
-        "user_id": 45187773,
-        "username": "omerbig2012"
-      },
-      {
-        "quantity": 7000,
-        "user_id": 113133477,
-        "username": "BlaBlaBla696"
-      },
-      {
-        "quantity": 5000,
-        "user_id": 56738129,
-        "username": "eillay22"
-      },
-      {
-        "quantity": 5000,
-        "user_id": 102754372,
-        "username": "Mar_Alpha"
-      },
-      {
-        "quantity": 4500,
-        "user_id": 137059641,
-        "username": "liamhochman2007"
-      },
-      {
-        "quantity": 4000,
-        "user_id": 3138930,
-        "username": "gerbi"
-      },
-      {
-        "quantity": 3500,
-        "user_id": 87190114,
-        "username": "RB6666"
-      },
-      {
-        "quantity": 3000,
-        "user_id": 63709644,
-        "username": "NinjaBoyOri"
-      },
-      {
-        "quantity": 2500,
-        "user_id": 135204469,
-        "username": "King2656"
-      }
-    ],
+    "kicks_gifts_month": [],
     "kicks_gifts_month_enabled": true,
     "kicks_gifts_week": [
+      {
+        "quantity": 2500,
+        "user_id": 86699076,
+        "username": "AVI_Peretz2003"
+      },
       {
         "quantity": 1000,
         "user_id": 121527155,
         "username": "Mikeystots"
+      },
+      {
+        "quantity": 501,
+        "user_id": 104803397,
+        "username": "shilo20"
+      },
+      {
+        "quantity": 500,
+        "user_id": 87170104,
+        "username": "VOLCANIC144"
+      },
+      {
+        "quantity": 500,
+        "user_id": 79212736,
+        "username": "kleinhandler10"
       }
     ],
     "kicks_gifts_week_enabled": true

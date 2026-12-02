@@ -55,14 +55,19 @@
     "kicks_gifts_lifetime_enabled": true,
     "kicks_gifts_month": [
       {
+        "quantity": 10500,
+        "user_id": 56738129,
+        "username": "eillay22"
+      },
+      {
+        "quantity": 5500,
+        "user_id": 108841451,
+        "username": "Ilay472"
+      },
+      {
         "quantity": 2500,
         "user_id": 135204469,
         "username": "King2656"
-      },
-      {
-        "quantity": 2000,
-        "user_id": 56738129,
-        "username": "eillay22"
       },
       {
         "quantity": 2000,
@@ -81,17 +86,37 @@
       },
       {
         "quantity": 500,
-        "user_id": 45187773,
-        "username": "omerbig2012"
+        "user_id": 89013843,
+        "username": "Dor121"
       },
       {
-        "quantity": 9,
-        "user_id": 77769329,
-        "username": "Guy010"
+        "quantity": 500,
+        "user_id": 80796292,
+        "username": "yossi8080"
+      },
+      {
+        "quantity": 500,
+        "user_id": 79933146,
+        "username": "Shak4d"
+      },
+      {
+        "quantity": 500,
+        "user_id": 50662143,
+        "username": "Wssloak"
       }
     ],
     "kicks_gifts_month_enabled": true,
     "kicks_gifts_week": [
+      {
+        "quantity": 10500,
+        "user_id": 56738129,
+        "username": "eillay22"
+      },
+      {
+        "quantity": 5500,
+        "user_id": 108841451,
+        "username": "Ilay472"
+      },
       {
         "quantity": 2500,
         "user_id": 86699076,
@@ -101,11 +126,6 @@
         "quantity": 2500,
         "user_id": 135204469,
         "username": "King2656"
-      },
-      {
-        "quantity": 2000,
-        "user_id": 56738129,
-        "username": "eillay22"
       },
       {
         "quantity": 2000,
@@ -134,13 +154,8 @@
       },
       {
         "quantity": 500,
-        "user_id": 87170104,
-        "username": "VOLCANIC144"
-      },
-      {
-        "quantity": 500,
-        "user_id": 79212736,
-        "username": "kleinhandler10"
+        "user_id": 89013843,
+        "username": "Dor121"
       }
     ],
     "kicks_gifts_week_enabled": true

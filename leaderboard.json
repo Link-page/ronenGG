@@ -65,7 +65,7 @@
         "username": "Ilay472"
       },
       {
-        "quantity": 2500,
+        "quantity": 3500,
         "user_id": 135204469,
         "username": "King2656"
       },
@@ -75,9 +75,24 @@
         "username": "gerbi"
       },
       {
+        "quantity": 1500,
+        "user_id": 50662143,
+        "username": "Wssloak"
+      },
+      {
         "quantity": 1000,
         "user_id": 87190114,
         "username": "RB6666"
+      },
+      {
+        "quantity": 1000,
+        "user_id": 79933146,
+        "username": "Shak4d"
+      },
+      {
+        "quantity": 1000,
+        "user_id": 45187773,
+        "username": "omerbig2012"
       },
       {
         "quantity": 1000,
@@ -88,21 +103,6 @@
         "quantity": 500,
         "user_id": 89013843,
         "username": "Dor121"
-      },
-      {
-        "quantity": 500,
-        "user_id": 80796292,
-        "username": "yossi8080"
-      },
-      {
-        "quantity": 500,
-        "user_id": 79933146,
-        "username": "Shak4d"
-      },
-      {
-        "quantity": 500,
-        "user_id": 50662143,
-        "username": "Wssloak"
       }
     ],
     "kicks_gifts_month_enabled": true,
@@ -118,19 +118,24 @@
         "username": "Ilay472"
       },
       {
+        "quantity": 3500,
+        "user_id": 135204469,
+        "username": "King2656"
+      },
+      {
         "quantity": 2500,
         "user_id": 86699076,
         "username": "AVI_Peretz2003"
       },
       {
-        "quantity": 2500,
-        "user_id": 135204469,
-        "username": "King2656"
-      },
-      {
         "quantity": 2000,
         "user_id": 3138930,
         "username": "gerbi"
+      },
+      {
+        "quantity": 1500,
+        "user_id": 50662143,
+        "username": "Wssloak"
       },
       {
         "quantity": 1000,
@@ -139,23 +144,18 @@
       },
       {
         "quantity": 1000,
-        "user_id": 121527155,
-        "username": "Mikeystots"
+        "user_id": 79933146,
+        "username": "Shak4d"
       },
       {
         "quantity": 1000,
-        "user_id": 103112585,
-        "username": "Yei_NE"
+        "user_id": 45187773,
+        "username": "omerbig2012"
       },
       {
-        "quantity": 501,
-        "user_id": 104803397,
-        "username": "shilo20"
-      },
-      {
-        "quantity": 500,
-        "user_id": 89013843,
-        "username": "Dor121"
+        "quantity": 1000,
+        "user_id": 121527155,
+        "username": "Mikeystots"
       }
     ],
     "kicks_gifts_week_enabled": true

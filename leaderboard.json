@@ -86,6 +86,11 @@
       },
       {
         "quantity": 1000,
+        "user_id": 8305661,
+        "username": "Twisteree"
+      },
+      {
+        "quantity": 1000,
         "user_id": 79933146,
         "username": "Shak4d"
       },
@@ -96,13 +101,8 @@
       },
       {
         "quantity": 1000,
-        "user_id": 103112585,
-        "username": "Yei_NE"
-      },
-      {
-        "quantity": 500,
-        "user_id": 89013843,
-        "username": "Dor121"
+        "user_id": 113133477,
+        "username": "BlaBlaBla696"
       }
     ],
     "kicks_gifts_month_enabled": true,
@@ -144,6 +144,11 @@
       },
       {
         "quantity": 1000,
+        "user_id": 8305661,
+        "username": "Twisteree"
+      },
+      {
+        "quantity": 1000,
         "user_id": 79933146,
         "username": "Shak4d"
       },
@@ -151,11 +156,6 @@
         "quantity": 1000,
         "user_id": 45187773,
         "username": "omerbig2012"
-      },
-      {
-        "quantity": 1000,
-        "user_id": 121527155,
-        "username": "Mikeystots"
       }
     ],
     "kicks_gifts_week_enabled": true

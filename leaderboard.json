@@ -70,29 +70,29 @@
         "username": "King2656"
       },
       {
-        "quantity": 2000,
-        "user_id": 79933146,
-        "username": "Shak4d"
-      },
-      {
-        "quantity": 2000,
+        "quantity": 3000,
         "user_id": 77637086,
         "username": "TripX0"
       },
       {
-        "quantity": 2000,
+        "quantity": 3000,
+        "user_id": 3138930,
+        "username": "gerbi"
+      },
+      {
+        "quantity": 2500,
         "user_id": 50662143,
         "username": "Wssloak"
       },
       {
-        "quantity": 2000,
+        "quantity": 2500,
         "user_id": 39366945,
         "username": "shalev_segev"
       },
       {
         "quantity": 2000,
-        "user_id": 3138930,
-        "username": "gerbi"
+        "user_id": 79933146,
+        "username": "Shak4d"
       },
       {
         "quantity": 2000,
@@ -100,22 +100,27 @@
         "username": "eliorroorlan"
       },
       {
-        "quantity": 1500,
-        "user_id": 8648553,
-        "username": "YusoO_o"
+        "quantity": 2000,
+        "user_id": 113133477,
+        "username": "BlaBlaBla696"
       }
     ],
     "kicks_gifts_month_enabled": true,
     "kicks_gifts_week": [
       {
-        "quantity": 2000,
+        "quantity": 3000,
         "user_id": 77637086,
         "username": "TripX0"
       },
       {
-        "quantity": 2000,
+        "quantity": 2500,
         "user_id": 39366945,
         "username": "shalev_segev"
+      },
+      {
+        "quantity": 1000,
+        "user_id": 3138930,
+        "username": "gerbi"
       },
       {
         "quantity": 710,
@@ -149,8 +154,8 @@
       },
       {
         "quantity": 500,
-        "user_id": 111755313,
-        "username": "idanraziel"
+        "user_id": 56738236,
+        "username": "yair_231"
       }
     ],
     "kicks_gifts_week_enabled": true

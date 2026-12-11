@@ -66,6 +66,11 @@
       },
       {
         "quantity": 3500,
+        "user_id": 50662143,
+        "username": "Wssloak"
+      },
+      {
+        "quantity": 3500,
         "user_id": 135204469,
         "username": "King2656"
       },
@@ -80,9 +85,9 @@
         "username": "gerbi"
       },
       {
-        "quantity": 2500,
-        "user_id": 50662143,
-        "username": "Wssloak"
+        "quantity": 3000,
+        "user_id": 113133477,
+        "username": "BlaBlaBla696"
       },
       {
         "quantity": 2500,
@@ -90,19 +95,14 @@
         "username": "shalev_segev"
       },
       {
+        "quantity": 2001,
+        "user_id": 33886367,
+        "username": "Ganani"
+      },
+      {
         "quantity": 2000,
         "user_id": 79933146,
         "username": "Shak4d"
-      },
-      {
-        "quantity": 2000,
-        "user_id": 123285432,
-        "username": "eliorroorlan"
-      },
-      {
-        "quantity": 2000,
-        "user_id": 113133477,
-        "username": "BlaBlaBla696"
       }
     ],
     "kicks_gifts_month_enabled": true,
@@ -118,6 +118,31 @@
         "username": "shalev_segev"
       },
       {
+        "quantity": 2001,
+        "user_id": 33886367,
+        "username": "Ganani"
+      },
+      {
+        "quantity": 2000,
+        "user_id": 110985224,
+        "username": "Shai_ke02"
+      },
+      {
+        "quantity": 1700,
+        "user_id": 79488211,
+        "username": "Amit110"
+      },
+      {
+        "quantity": 1500,
+        "user_id": 50662143,
+        "username": "Wssloak"
+      },
+      {
+        "quantity": 1500,
+        "user_id": 113133477,
+        "username": "BlaBlaBla696"
+      },
+      {
         "quantity": 1000,
         "user_id": 3138930,
         "username": "gerbi"
@@ -131,31 +156,6 @@
         "quantity": 700,
         "user_id": 1002190986,
         "username": "TrixeThe0ne"
-      },
-      {
-        "quantity": 500,
-        "user_id": 8881750,
-        "username": "Daniel09_D"
-      },
-      {
-        "quantity": 500,
-        "user_id": 79838383,
-        "username": "ProMonKeyBTW"
-      },
-      {
-        "quantity": 500,
-        "user_id": 67440399,
-        "username": "HenAmar2005"
-      },
-      {
-        "quantity": 500,
-        "user_id": 66906501,
-        "username": "FlYeRBlue"
-      },
-      {
-        "quantity": 500,
-        "user_id": 56738236,
-        "username": "yair_231"
       }
     ],
     "kicks_gifts_week_enabled": true

@@ -70,7 +70,7 @@
         "username": "DuduZest"
       },
       {
-        "quantity": 3500,
+        "quantity": 4000,
         "user_id": 50662143,
         "username": "Wssloak"
       },
@@ -78,6 +78,11 @@
         "quantity": 3500,
         "user_id": 135204469,
         "username": "King2656"
+      },
+      {
+        "quantity": 3500,
+        "user_id": 113133477,
+        "username": "BlaBlaBla696"
       },
       {
         "quantity": 3000,
@@ -90,74 +95,18 @@
         "username": "gerbi"
       },
       {
-        "quantity": 3000,
-        "user_id": 113133477,
-        "username": "BlaBlaBla696"
-      },
-      {
         "quantity": 2500,
-        "user_id": 39366945,
-        "username": "shalev_segev"
-      },
-      {
-        "quantity": 2200,
-        "user_id": 79488211,
-        "username": "Amit110"
-      }
-    ],
-    "kicks_gifts_month_enabled": true,
-    "kicks_gifts_week": [
-      {
-        "quantity": 5000,
-        "user_id": 76923967,
-        "username": "DuduZest"
-      },
-      {
-        "quantity": 3000,
-        "user_id": 77637086,
-        "username": "TripX0"
-      },
-      {
-        "quantity": 2500,
-        "user_id": 39366945,
-        "username": "shalev_segev"
-      },
-      {
-        "quantity": 2200,
-        "user_id": 79488211,
-        "username": "Amit110"
-      },
-      {
-        "quantity": 2001,
-        "user_id": 33886367,
-        "username": "Ganani"
-      },
-      {
-        "quantity": 2000,
-        "user_id": 110985224,
-        "username": "Shai_ke02"
-      },
-      {
-        "quantity": 1500,
         "user_id": 67440399,
         "username": "HenAmar2005"
       },
       {
-        "quantity": 1500,
-        "user_id": 50662143,
-        "username": "Wssloak"
-      },
-      {
-        "quantity": 1500,
-        "user_id": 113133477,
-        "username": "BlaBlaBla696"
-      },
-      {
-        "quantity": 1000,
-        "user_id": 79617772,
-        "username": "uriel_ohayon"
+        "quantity": 2500,
+        "user_id": 39366945,
+        "username": "shalev_segev"
       }
     ],
+    "kicks_gifts_month_enabled": true,
+    "kicks_gifts_week": [],
     "kicks_gifts_week_enabled": true
   },
   "message": "Success"

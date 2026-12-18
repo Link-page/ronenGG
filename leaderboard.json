@@ -55,6 +55,11 @@
     "kicks_gifts_lifetime_enabled": true,
     "kicks_gifts_month": [
       {
+        "quantity": 25000,
+        "user_id": 105371432,
+        "username": "bulbulHakabulubul"
+      },
+      {
         "quantity": 15500,
         "user_id": 56738129,
         "username": "eillay22"
@@ -98,15 +103,15 @@
         "quantity": 2500,
         "user_id": 67440399,
         "username": "HenAmar2005"
-      },
-      {
-        "quantity": 2500,
-        "user_id": 45187773,
-        "username": "omerbig2012"
       }
     ],
     "kicks_gifts_month_enabled": true,
     "kicks_gifts_week": [
+      {
+        "quantity": 25000,
+        "user_id": 105371432,
+        "username": "bulbulHakabulubul"
+      },
       {
         "quantity": 5000,
         "user_id": 56738129,
@@ -151,11 +156,6 @@
         "quantity": 500,
         "user_id": 50662143,
         "username": "Wssloak"
-      },
-      {
-        "quantity": 500,
-        "user_id": 113133477,
-        "username": "BlaBlaBla696"
       }
     ],
     "kicks_gifts_week_enabled": true

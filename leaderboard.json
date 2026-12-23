@@ -108,9 +108,19 @@
     "kicks_gifts_month_enabled": true,
     "kicks_gifts_week": [
       {
-        "quantity": 500,
+        "quantity": 1000,
         "user_id": 8694223,
         "username": "Matan12"
+      },
+      {
+        "quantity": 1000,
+        "user_id": 80551886,
+        "username": "L1am70"
+      },
+      {
+        "quantity": 500,
+        "user_id": 87170104,
+        "username": "VOLCANIC144"
       },
       {
         "quantity": 500,
@@ -118,9 +128,19 @@
         "username": "YusoO_o"
       },
       {
+        "quantity": 500,
+        "user_id": 77880838,
+        "username": "hapsanhod"
+      },
+      {
         "quantity": 10,
         "user_id": 102381000,
         "username": "takashiflame"
+      },
+      {
+        "quantity": 7,
+        "user_id": 35751125,
+        "username": "itay_os"
       },
       {
         "quantity": 1,

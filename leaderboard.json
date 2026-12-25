@@ -113,6 +113,11 @@
         "username": "Matan12"
       },
       {
+        "quantity": 1500,
+        "user_id": 37376706,
+        "username": "Rashford333"
+      },
+      {
         "quantity": 1000,
         "user_id": 87190114,
         "username": "RB6666"
@@ -121,6 +126,11 @@
         "quantity": 1000,
         "user_id": 80551886,
         "username": "L1am70"
+      },
+      {
+        "quantity": 500,
+        "user_id": 8881750,
+        "username": "Daniel09_D"
       },
       {
         "quantity": 500,
@@ -146,16 +156,6 @@
         "quantity": 500,
         "user_id": 66906501,
         "username": "FlYeRBlue"
-      },
-      {
-        "quantity": 500,
-        "user_id": 113133477,
-        "username": "BlaBlaBla696"
-      },
-      {
-        "quantity": 500,
-        "user_id": 100577293,
-        "username": "dean01012"
       }
     ],
     "kicks_gifts_week_enabled": true
